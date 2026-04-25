@@ -4,7 +4,7 @@ Fork of ForceItemsEqualShare with more fixes for AC and a new method of handling
 
 ## Fork Changes
 
-### 1.4.0-Paradox
+### 1.4.1
 Fixes
 - Fix temporary items being counted for inventory cost
 - Add meal items cost

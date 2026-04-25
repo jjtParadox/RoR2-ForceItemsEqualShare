@@ -1,6 +1,6 @@
 {
     "name": "ForceItemsEqualShare_Paradox",
-    "version_number": "1.4.0",
+    "version_number": "1.4.1",
     "website_url": "https://github.com/jjtParadox/RoR2-ForceItemsEqualShare/tree/fork",
     "description": "Fork of ForceItemsEqualShare with fixes for AC and new temp speed method",
     "dependencies": [
