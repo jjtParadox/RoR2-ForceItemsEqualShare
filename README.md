@@ -1,3 +1,22 @@
+# RoR2-ForceItemsEqualShare-Paradox
+
+Fork of ForceItemsEqualShare with more fixes for AC and a new method of handling item disproportion by giving temporary speed.
+
+## Fork Changes
+
+### 1.4.0-Paradox
+Fixes
+- Fix temporary items being counted for inventory cost
+- Add meal items cost
+- Simplify cost exclusions to exclude all untiered or hidden items
+- Exclude lepton daisy and new AC quest items from cost
+- Consumed regenerating items get calculated as non-consumed
+
+New temporary speed method for handling disproportionate inventories
+- Give a temporary red whip to players that are behind
+- Intended to help behind players get to items without boosting overall team power long-term
+- Inventory cost of the temporary red whip is configurable
+
 # RoR2-ForceItemsEqualShare
 RoR2 mod - force all players to have similar amount of items per match
 

@@ -9,8 +9,8 @@ namespace ForceItemsEqualShare
     public class ForceItemsEqualSharePlugin : BaseUnityPlugin
     {
         public const string ModVer = "1.4.0";
-        public const string ModName = "ForceItemsEqualShare";
-        public const string ModGuid = "com.Mordrog.ForceItemsEqualShare";
+        public const string ModName = "ForceItemsEqualShare-Paradox";
+        public const string ModGuid = "jjtParadox.ForceItemsEqualShare";
 
         public ForceItemsEqualSharePlugin()
         {

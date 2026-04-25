@@ -1,8 +1,8 @@
 {
-    "name": "ForceItemsEqualShare",
+    "name": "ForceItemsEqualShare_Paradox",
     "version_number": "1.4.0",
-    "website_url": "https://github.com/Mordrog/RoR2-ForceItemsEqualShare",
-    "description": "The mod should deal with imbalance items distribution when some players start to fall off in game.",
+    "website_url": "https://github.com/jjtParadox/RoR2-ForceItemsEqualShare/tree/fork",
+    "description": "Fork of ForceItemsEqualShare with fixes for AC and new temp speed method",
     "dependencies": [
         "bbepis-BepInExPack-5.4.2121",
         "RiskofThunder-R2API_Prefab-1.1.1"
