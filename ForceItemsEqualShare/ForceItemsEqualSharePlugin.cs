@@ -8,7 +8,7 @@ namespace ForceItemsEqualShare
     [BepInPlugin(ModGuid, ModName, ModVer)]
     public class ForceItemsEqualSharePlugin : BaseUnityPlugin
     {
-        public const string ModVer = "1.4.1";
+        public const string ModVer = "1.4.2";
         public const string ModName = "ForceItemsEqualShare_Paradox";
         public const string ModGuid = "jjtParadox.ForceItemsEqualShare";
 

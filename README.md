@@ -4,6 +4,9 @@ Fork of ForceItemsEqualShare with more fixes for AC and a new method of handling
 
 ## Fork Changes
 
+### 1.4.2
+Change speed item to Energy Drink
+
 ### 1.4.1
 Fixes
 - Fix temporary items being counted for inventory cost
